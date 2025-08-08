@@ -1,0 +1,5 @@
+!!Configuration
+chargerId: 123456789
+card: CARDID
+username: name@provider.com
+password: changeme
